@@ -73,3 +73,14 @@ This logical description of the flows could have various implementations dependi
 * File transfer
 * short message
 
+# Limitations of the credit transfer
+Two major limitations on the Credit transfer service:
+1.	Bob is obliged to give, by another means, the amount requested and his account identifiers, such as IBAN and BIC
+2.	Bob is not informed of the status of the credit transfer (Alice is by the flow 2) and so is obliged to wait at the flow 4 to be sure that the funds are available. This could be a minor drawback if the clearing and settlement mechanism is very quick (few seconds) with is not the case for most of the existing systems.
+
+<div>
+          <a href=
+             "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct005.pml">
+            <img alt="Push credit transfer flow, SEPA example" width="100%" src=
+		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct005.pml"/></a>
+	</div>
