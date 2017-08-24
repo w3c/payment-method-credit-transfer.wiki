@@ -109,7 +109,7 @@ In our view a payment is a mechanism that links a purchase (done by Alice from B
 The Credit Transfer could be used to pay purchases but also to manage accounts (cash management). As the credit transfer is not specifically designed to make payement (unlike a card system wich is design specifically to do payement), other additional mecanism help to do that.
 
 # The bill presentment
-
+## Flows of the Bill presentment mechanism with Credit Transfer
 The bill presentment is an enhanced cinematic with a set of messages  that provide a mechanism to exchange data (identifiers/amount/information) before the credit transfer.
 
 <div>
@@ -118,5 +118,35 @@ The bill presentment is an enhanced cinematic with a set of messages  that provi
             <img alt="Push credit transfer flow, SEPA example" width="100%" src=
 		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct006.pml"/></a>
 	</div>
+
+Two additional flows are defined before the credit transfer in the sequence:
+1. Creditorpaymentactivationrequest (or pain.013) is a message sent from Bob to Alice
+2. CreditorPaymentactivationRequestStatusReport (pain.014) is the return message to Bob
+
+## Advantages of Bill Presentment
+The main advantage of a bill presentment system:
+* Bob could be at the beginning of the sequence, which is useful if Bob is a retailer
+* There is an electronic flow (#2) that could help Bob to have information before receiving the funds that could come later (Day+1 in SEPA but many more days in other schemes)
+* By automatically linking #1 and #3 flows, some errors (wrong IBAN of Bob,…) could be avoided
+
+## Limitations of bill presentment systems
+The main limitations are:
+1. How to send those 2 mew messages?
+** using the Internet, but with which security measures
+** using an existing Clearing & Settlement system (CSM), but what about the limitation of the CSM, as batch processing
+2. What is the period of validity of the first message? At what time Bob should consider that Alice will not answer to the request?
+3. What are the identifiers of Alice to receive those 2 new messages?
+** IBAN of Alice, but how to protect this IBAN 
+*** at the Bob information system level
+*** during the exchange
+** Other identifier, and how to manage it
+4. Is the “creditorPaymentactivationRequestStatusReport” a signed message that could give reliable information
+** guarantee that the funds will be transferred
+** guarantee that is really Alice who send the message
+
+* All those limitations are addressed depending of the each bill presentment system which defines they own rules (they are not interoperable)
+* Often those systems are dedicated to end of the month (or slow) payments, mainly by utilities.
+* The exchange mechanisms are often the CSM, and the batch operations are not an issue when dealing with utilities invoices.
+* Identifiers are IBAN or alias of IBAN to avoid direct debit fraud
 
 
