@@ -37,3 +37,19 @@ a.	Alice SHOULD give the identifier of BOB account, mainly based on the IBAN (id
 
 
 ## Interbank credit transfer
+
+The next phase is then described in the draw below, generally using CSM that are often specialized depending of the types of transaction to manage:
+*Mass payment, mainly D+1 settlement, 
+**Could be, net settlement before clearing
+**Or, clearing before net  settlement with additional mechanism for risk management
+*TARGET 2 for real time gross clearing
+*RIPPLE tomorrow 
+*…
+
+
+<div>
+          <a href=
+             "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct002.pml">
+            <img alt="Push credit transfer flow, SEPA example" width="100%" src=
+		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct002.pml"/></a>
+	</div>
