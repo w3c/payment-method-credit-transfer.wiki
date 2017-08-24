@@ -11,6 +11,13 @@ This presentation is mainly based on experiences of the SEPA Credit Transfer (SC
 
 # Nominal flows of the Credit Transfer
 
+The main objectif of a credit transfer is to move funds from the account of the originator (the payer) the the beneficiary (the payee). To do that the following steps are done:
+1 the originator initiates the credit transfer to his (her) bank
+2 the bank of the originator debits the account of the originator and then sends the credit transfer to the bank of the beneficiary
+3 the bank of the beneficiary credit the account of the beneficiary and notifies the beneficiary for the reception of money
+
+During the second processus, they are additionnal functions in order to settle the accounts of the two banks, accounts that are hold at the central bank. Those details are not worth to be detailed for our purpose. Thos functions are operated by Clearing and Settlement Mechanism (CSM).
+
 ## The initiation of the credit transfer by the originator
 
 <div>
@@ -23,7 +30,10 @@ This presentation is mainly based on experiences of the SEPA Credit Transfer (SC
 1.	By the “customer  credit transfer initiation (pain.001)” the customer (Alice) is giving order to her bank to process a credit transfer to the account of Bob
 a.	Alice SHOULD give the identifier of BOB account, mainly based on the IBAN (identifier of the account) and the BIC (identifier of the Bank of Bob)
 2.	The bank of Alice is supposed to answer with a customer Payment status report (aka PSR or pain.002). They could be a series of PSR depending of the Status of treatment at the level of the bank :
-a.	Status 0 : the bank A receive the file (if done by file, obviously)
-b.	Satus 1 : the Bank A is able to read the records in the file
-c.	Satus 2 : The bank A is able to process the record : the account (of Alice) has enough money
-d.	Status 3 : the credit transfer has been sent and pay trough the CSM (clearing and settlement mechanism)
+*Status 0 : the bank A receive the file (if done by file, obviously)
+*Satus 1 : the Bank A is able to read the records in the file
+*Satus 2 : The bank A is able to process the record : the account (of Alice) has enough money
+*Status 3 : the credit transfer has been sent and pay trough the CSM (clearing and settlement mechanism)
+
+
+## Interbank credit transfer
