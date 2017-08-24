@@ -39,13 +39,12 @@ a.	Alice SHOULD give the identifier of BOB account, mainly based on the IBAN (id
 ## Interbank credit transfer
 
 The next phase is then described in the draw below, generally using CSM that are often specialized depending of the types of transaction to manage:
-*Mass payment, mainly D+1 settlement, 
+*Mass payment, mainly D+1 settlement
 **Could be, net settlement before clearing
 **Or, clearing before net  settlement with additional mechanism for risk management
 *TARGET 2 for real time gross clearing
 *RIPPLE tomorrow 
 *…
-
 
 <div>
           <a href=
