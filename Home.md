@@ -90,6 +90,15 @@ Two major issues on the Credit transfer service:
 The main weaknesses are:
 1. On flow 1, the necessity of a secure validation of the CreditTransferInitiation to avoid fraud. Those authentication mechanism depend on the type of clients (customer, companies) and are up to the bank
 2. Alice should be sure that the account number of Bob (IBAN/BIC) are thos of Bob. If not, it could be a man in the middle attack and the credit transfer goes to another account. As the credit transfer is irrevocable, the protection against this type of attack is important (that is, having a way to securely link the account number and Bob's name)
-3. Alice and Bob should share the same credit transfer scheme: i.e. the two banks should share the same Clearing and Settlement Mechanism.
+3. Alice and Bob should share the same credit transfer scheme
 
+# Schemes of Credit Transfer
+In the payment industry, a shcem is a set of rule, that contractually binds the actors (banks) that adhere to this scheme. 
+
+## SEPA Credit Transfer
+For example, the SEPA Credit Transfer (SCT) scheme, is defined by the EPC
+[European Payment Council](https://www.europeanpaymentscouncil.eu/) and states the format to be used, the speed of the credit transfer. All those rules are due to have a harmonized usage through Europe and also to comply with legislation. Maximum time from debit of the account of Alice and Credit account of Bob is one day
+
+## Instant Payment
+A new scheme is under construction in Europe in order to have a  maximum time between debit and credit of 10 seconds.
 
