@@ -88,8 +88,8 @@ Two major issues on the Credit transfer service:
 
 ## Weakness of the credit transfer
 The main weaknesses are:
-1 On flow 1, the necessity of a secure validation of the CreditTransferInitiation to avoid fraud. Those authentication mechanism depend on the type of clients (customer, companies) and are up to the bank
-2 Alice should be sure that the account number of Bob (IBAN/BIC) are thos of Bob. If not, it could be a man in the middle attack and the credit transfer goes to another account. As the credit transfer is irrevocable, the protection against this type of attack is important (that is, having a way to securely link the account number and Bob's name)
-3 Alice and Bob should share the same credit transfer scheme: i.e. the two banks should share the same Clearing and Settlement Mechanism.
+1. On flow 1, the necessity of a secure validation of the CreditTransferInitiation to avoid fraud. Those authentication mechanism depend on the type of clients (customer, companies) and are up to the bank
+2. Alice should be sure that the account number of Bob (IBAN/BIC) are thos of Bob. If not, it could be a man in the middle attack and the credit transfer goes to another account. As the credit transfer is irrevocable, the protection against this type of attack is important (that is, having a way to securely link the account number and Bob's name)
+3. Alice and Bob should share the same credit transfer scheme: i.e. the two banks should share the same Clearing and Settlement Mechanism.
 
 
