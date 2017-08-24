@@ -102,3 +102,21 @@ For example, the SEPA Credit Transfer (SCT) scheme, is defined by the EPC
 ## Instant Payment
 A new scheme is under construction in Europe in order to have a  maximum time between debit and credit of 10 seconds.
 
+# Credit Transfer versus Payment
+
+In our view a payment is a mechanism that links a purchase (done by Alice from Bob the retailer) with the transfer of funds between the account of Alice and the account of Bob.
+
+The Credit Transfer could be used to pay purchases but also to manage accounts (cash management). As the credit transfer is not specifically designed to make payement (unlike a card system wich is design specifically to do payement), other additional mecanism help to do that.
+
+# The bill presentment
+
+The bill presentment is an enhanced cinematic with a set of messages  that provide a mechanism to exchange data (identifiers/amount/information) before the credit transfer.
+
+<div>
+          <a href=
+             "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct006.pml">
+            <img alt="Push credit transfer flow, SEPA example" width="100%" src=
+		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct006.pml"/></a>
+	</div>
+
+
