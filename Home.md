@@ -74,7 +74,8 @@ This logical description of the flows could have various implementations dependi
 * short message
 
 # Limitations of the credit transfer
-Two major limitations on the Credit transfer service:
+## Operational issues
+Two major issues on the Credit transfer service:
 1.	Bob is obliged to give, by another means, the amount requested and his account identifiers, such as IBAN and BIC
 2.	Bob is not informed of the status of the credit transfer (Alice is by the flow 2) and so is obliged to wait at the flow 4 to be sure that the funds are available. This could be a minor drawback if the clearing and settlement mechanism is very quick (few seconds) with is not the case for most of the existing systems.
 
@@ -84,3 +85,10 @@ Two major limitations on the Credit transfer service:
             <img alt="Push credit transfer flow, SEPA example" width="100%" src=
 		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct005.pml"/></a>
 	</div>
+## Weakness of the credit transfer
+The main weaknesses are:
+1.	On flow 1, the necessity of a secure validation of the CreditTransferInitiation to avoid fraud. Those authentication mechanism depend on the type of clients (customer, companies) and are up to the bank
+2.	Alice should be sure that the account number of Bob (IBAN/BIC) are thos of Bob. If not, it could be a man in the middle attack and the credit transfer goes to another account. As the credit transfer is irrevocable, the protection against this type of attack is important (that is, having a way to securely link the account number and Bob's name)
+3.	Alice and Bob should share the same credit transfer scheme: i.e. the two banks should share the same Clearing and Settlement Mechanism.
+
+
