@@ -3,7 +3,7 @@ This wiki is an introduction on the key elements that structured a web payment u
 This document will successively present:
 * The credit transfer
 * The bill presentment
-* the webpayment credit transfer (or push credit transfer)
+* the [Push credit transfer](Push credit transfer)
 * the webpayment pull credit transfer
 
 All the document will use the terminology and the glossary of the ISO 20022 when possible and personal terms when applicable. Reference to ISO 20022 messages are done only to provide an idea of the dataset necessary for implementation but the aim of the document is provide a logical view of the system.
