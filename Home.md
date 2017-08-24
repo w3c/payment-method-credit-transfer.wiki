@@ -58,3 +58,17 @@ The FIToFICustormerCreditTransfer is the pacs.008 of the ISO 20022.
 ## Notification of Bob
 
 The next stage is the information of Bob of receiving the funds.
+
+<div>
+          <a href=
+             "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct004.pml">
+            <img alt="Push credit transfer flow, SEPA example" width="100%" src=
+		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct004.pml"/></a>
+	</div>
+
+The “BankToCustomerDebitCreditNotification” (or camt054) is the message used to inform Bob of the credit on his account. Other type of information could be used to inform Bob: the statement (camt.053 in the ISO 20022) or any message given by the bank.
+
+This logical description of the flows could have various implementations depending on the interfaces used by Alice and Bob. Those interfaces could be divided into two categories:
+* Home banking
+* File transfer
+
