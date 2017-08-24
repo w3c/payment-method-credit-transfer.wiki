@@ -39,12 +39,12 @@ a.	Alice SHOULD give the identifier of BOB account, mainly based on the IBAN (id
 ## Interbank credit transfer
 
 The next phase is then described in the draw below, generally using CSM that are often specialized depending of the types of transaction to manage:
-*Mass payment, mainly D+1 settlement
-**Could be, net settlement before clearing
-**Or, clearing before net  settlement with additional mechanism for risk management
-*TARGET 2 for real time gross clearing
-*RIPPLE tomorrow 
-*…
+* Mass payment, mainly D+1 settlement
+** Could be, net settlement before clearing
+** Or, clearing before net  settlement with additional mechanism for risk management
+* TARGET 2 for real time gross clearing
+* RIPPLE tomorrow 
+* …
 
 <div>
           <a href=
@@ -71,4 +71,5 @@ The “BankToCustomerDebitCreditNotification” (or camt054) is the message used
 This logical description of the flows could have various implementations depending on the interfaces used by Alice and Bob. Those interfaces could be divided into two categories:
 * Home banking
 * File transfer
+* short message
 
