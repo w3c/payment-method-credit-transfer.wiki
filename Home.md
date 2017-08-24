@@ -133,7 +133,7 @@ The main advantage of a bill presentment system:
 The main limitations are:
 1. How to send those 2 mew messages?
     ** using the Internet, but with which security measures
-    ** using an existing Clearing & Settlement system (CSM), but what about the limitation of the CSM, as batch processing
+   ** using an existing Clearing & Settlement system (CSM), but what about the limitation of the CSM, as batch processing
 2. What is the period of validity of the first message? At what time Bob should consider that Alice will not answer to the request?
 3. What are the identifiers of Alice to receive those 2 new messages?
     ** IBAN of Alice, but how to protect this IBAN 
