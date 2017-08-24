@@ -53,3 +53,9 @@ The next phase is then described in the draw below, generally using CSM that are
             <img alt="Push credit transfer flow, SEPA example" width="100%" src=
 		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct002.pml"/></a>
 	</div>
+
+The FIToFICustormerCreditTransfer is the pacs.008 of the ISO 20022.
+
+## Notification of Bob
+
+The next stage is the information of Bob of receiving the funds.
