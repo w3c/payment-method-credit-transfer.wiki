@@ -1,4 +1,17 @@
-Welcome to the webpayments-methods-credit-transfer-direct-debit wiki!
+# Introduction
+This wiki is an introduction on the key elements that structured a web payment using Credit Transfer to move funds. 
+This document will successively present:
+*The credit transfer
+*The bill presentment
+*The e-payment
+*The pull credit transfer
+
+All the document will use the terminology and the glossary of the ISO 20022 when possible and personal terms when applicable. Reference to ISO 20022 messages are done only to provide an idea of the dataset necessary for implementation but the aim of the document is provide a logical view of the system.
+This presentation is mainly based on experiences of the SEPA Credit Transfer (SCT based on ISO 20022) and the SEPAmail-RUBIS project that extend the SCT.
+
+# Nominal flows of the Credit Transfer
+
+## The initiation of the credit transfer by the originator
 
 <div>
           <a href=
@@ -6,3 +19,11 @@ Welcome to the webpayments-methods-credit-transfer-direct-debit wiki!
             <img alt="Push credit transfer flow, SEPA example" width="100%" src=
 		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct001.pml"/></a>
 	</div>
+
+1.	By the “customer  credit transfer initiation (pain.001)” the customer (Alice) is giving order to her bank to process a credit transfer to the account of Bob
+a.	Alice SHOULD give the identifier of BOB account, mainly based on the IBAN (identifier of the account) and the BIC (identifier of the Bank of Bob)
+2.	The bank of Alice is supposed to answer with a customer Payment status report (aka PSR or pain.002). They could be a series of PSR depending of the Status of treatment at the level of the bank :
+a.	Status 0 : the bank A receive the file (if done by file, obviously)
+b.	Satus 1 : the Bank A is able to read the records in the file
+c.	Satus 2 : The bank A is able to process the record : the account (of Alice) has enough money
+d.	Status 3 : the credit transfer has been sent and pay trough the CSM (clearing and settlement mechanism)
