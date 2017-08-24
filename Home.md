@@ -85,6 +85,7 @@ Two major issues on the Credit transfer service:
             <img alt="Push credit transfer flow, SEPA example" width="100%" src=
 		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct005.pml"/></a>
 	</div>
+
 ## Weakness of the credit transfer
 The main weaknesses are:
 1 On flow 1, the necessity of a secure validation of the CreditTransferInitiation to avoid fraud. Those authentication mechanism depend on the type of clients (customer, companies) and are up to the bank
