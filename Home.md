@@ -1,10 +1,10 @@
 # Introduction
 This wiki is an introduction on the key elements that structured a web payment using Credit Transfer to move funds. 
 This document will successively present:
-*The credit transfer
-*The bill presentment
-*The e-payment
-*The pull credit transfer
+* The credit transfer
+* The bill presentment
+* webpayment credit transfer
+*webpayment pull credit transfer
 
 All the document will use the terminology and the glossary of the ISO 20022 when possible and personal terms when applicable. Reference to ISO 20022 messages are done only to provide an idea of the dataset necessary for implementation but the aim of the document is provide a logical view of the system.
 This presentation is mainly based on experiences of the SEPA Credit Transfer (SCT based on ISO 20022) and the SEPAmail-RUBIS project that extend the SCT.
