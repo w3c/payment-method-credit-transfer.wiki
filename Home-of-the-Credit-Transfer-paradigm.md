@@ -93,7 +93,7 @@ The main weaknesses are:
 3. Alice and Bob should share the same credit transfer scheme
 
 # Schemes of Credit Transfer
-In the payment industry, a shcem is a set of rule, that contractually binds the actors (banks) that adhere to this scheme. 
+In the payment industry, a scheme is a set of rule, that contractually binds the actors (banks) that adhere to this scheme. 
 
 ## SEPA Credit Transfer
 For example, the SEPA Credit Transfer (SCT) scheme, is defined by the EPC
@@ -102,11 +102,19 @@ For example, the SEPA Credit Transfer (SCT) scheme, is defined by the EPC
 ## Instant Payment
 A new scheme is under construction in Europe in order to have a  maximum time between debit and credit of 10 seconds.
 
+## Corespondent Banking
+The corespondent banking is a generic term for a hudge number of bilateral agreements between banks in order ot provide Credit Transfer from almost any banks in the world to any banks. So far, it is not exactly a scheme because rules are not always the same: they depend of each bilateral agreement.
+As it is quite impossible for a bank to manage bilateral agreements with ALL the banks of the planet, a credit transfer could spring from different banks before reaching the ultimate target. This lead to a feeling of no transparency of the system.
+Technically those bilateral agreement use the SWIFT network but it could also be other networks or direct connections.
+
+## Faster Payment
+Instant Payment used in UK.
+
 # Credit Transfer versus Payment
 
 In our view a payment is a mechanism that links a purchase (done by Alice from Bob the retailer) with the transfer of funds between the account of Alice and the account of Bob.
 
-The Credit Transfer could be used to pay purchases but also to manage accounts (cash management). As the credit transfer is not specifically designed to make payement (unlike a card system wich is design specifically to do payement), other additional mecanism help to do that.
+The Credit Transfer could be used to pay purchases but also to manage accounts (cash management). As the credit transfer is not specifically designed to make payment (unlike a card system wich is design specifically to do payement), other additional mechanism help to do that.
 
 # The bill presentment
 ## Flows of the Bill presentment mechanism with Credit Transfer
