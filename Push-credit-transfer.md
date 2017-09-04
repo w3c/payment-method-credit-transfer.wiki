@@ -22,7 +22,7 @@ a "Pull credit Transfer" is when the authentication is done by the payer (mandat
 		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct008.pml"/></a>
 	</div>
 
-# Proposal for WebPaymùent Push Credit Transfer
+# Proposal for WebPayment Push Credit Transfer
 
 In order to cope with the issues previously highlighted, we propose a flow diagram.
 
