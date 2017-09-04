@@ -13,7 +13,18 @@ We named "push Credit Transfer" a credit transfer where the authentication and t
 
 a "Pull credit Transfer" is when the authentication is done by the payer (mandatory) and the trigger is done by the payee.
 
-# Context of the webpayment
+# Bill presentment issues in the context of the webpayment
+
+<div>
+          <a href=
+             "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct008.pml">
+            <img alt="Push credit transfer flow, SEPA example" width="100%" src=
+		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct008.pml"/></a>
+	</div>
+
+# Proposal for WebPaymùent Push Credit Transfer
+
+In order to cope with the issues previously highlighted, we propose a flow diagram.
 
 <div>
           <a href=
