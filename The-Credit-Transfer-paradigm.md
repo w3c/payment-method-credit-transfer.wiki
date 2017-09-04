@@ -140,17 +140,17 @@ The main advantage of a bill presentment system:
 ## Limitations of bill presentment systems
 The main limitations are:
 1. How to send those 2 mew messages?
-    ** using the Internet, but with which security measures
-   ** using an existing Clearing & Settlement system (CSM), but what about the limitation of the CSM, as batch processing
+* using the Internet, but with which security measures
+* using an existing Clearing & Settlement system (CSM), but what about the limitation of the CSM, as batch processing
 2. What is the period of validity of the first message? At what time Bob should consider that Alice will not answer to the request?
 3. What are the identifiers of Alice to receive those 2 new messages?
-    ** IBAN of Alice, but how to protect this IBAN 
-        *** at the Bob information system level
-        *** during the exchange
-    ** Other identifier, and how to manage it
+* IBAN of Alice, but how to protect this IBAN 
+** at the Bob information system level
+** during the exchange
+** Other identifier, and how to manage it
 4. Is the “creditorPaymentactivationRequestStatusReport” a signed message that could give reliable information
-    ** guarantee that the funds will be transferred
-    ** guarantee that is really Alice who send the message
+** guarantee that the funds will be transferred
+** guarantee that is really Alice who send the message
 
 * All those limitations are addressed depending of the each bill presentment system which defines they own rules (they are not interoperable)
 * Often those systems are dedicated to end of the month (or slow) payments, mainly by utilities.
