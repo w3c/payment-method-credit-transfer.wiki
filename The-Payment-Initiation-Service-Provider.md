@@ -23,3 +23,11 @@ Main principles written in the directive:
             <img alt="Push credit transfer flow, SEPA example" width="100%" src=
 		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct011.pml"/></a>
 	</div>
+
+# Main advantage of those flows
+in the link with the webpayment working group, those flows enable a very simple interface for the payer: the PaymentApp is reduced to a form filler with an account number. With the account number (IBAN in Europe), the PISP could:
+1. infer the bank of the payer
+1. infer the URL of the API of the Bank
+1. put all the data (from the merchant & form the payer) into the Payer Bank API 
+1. wait for the answser
+1. inform the merchant
