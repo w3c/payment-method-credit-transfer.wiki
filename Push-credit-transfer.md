@@ -37,4 +37,4 @@ Even if those flows give improvments, there are still issues:
 1. account of the payee should not be tampered during the flow (1), if not the money will reach another account
 2. the merchant should be abble to control the validity of the information of the bank (that is the data of the payment status report) in order to be sure that the credit transfer is correctly initiated
 
-Furthermore, those flows prevent the merchant to finally change the amount (all items are not available at same time) or to differ the payment. For example, some legislation may differ the payment untill delivery is on progress.
+Furthermore, it si impossible for the merchant to finally change the amount (for example, if part of items are not available at same time) or to differ the payment. delay the payment is required wiith some legislation in order to synchronise the payment with the delivery.
