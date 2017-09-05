@@ -16,3 +16,10 @@ Main principles written in the directive:
 * the bank of the payer need only to provide an authentication mechanism to its client and is not oblige to provide a full interface to initate payement (and deploy App for example)
 
 # Flows 
+
+<div>
+          <a href=
+             "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct008.pml">
+            <img alt="Push credit transfer flow, SEPA example" width="100%" src=
+		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct008.pml"/></a>
+	</div>
