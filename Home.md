@@ -7,6 +7,7 @@ This document will successively present:
 * The bill presentment
 * the [Webpayment credit transfer (Push credit transfer)](https://github.com/w3c/webpayments-methods-credit-transfer-direct-debit/wiki/Push-credit-transfer)
 * the [Webpayment pull credit transfer](https://github.com/w3c/webpayments-methods-credit-transfer-direct-debit/wiki/Pull-Credit-Transfer)
+* Credit transfer with Payment Service Provider
 
 All the document will use the terminology and the glossary of the ISO 20022 when possible and personal terms when applicable. Reference to ISO 20022 messages are done only to provide an idea of the dataset necessary for implementation but the aim of the document is provide a logical view of the system.
 This presentation is mainly based on experiences of the SEPA Credit Transfer (SCT based on ISO 20022) and the SEPAmail-RUBIS project that extend the SCT.
