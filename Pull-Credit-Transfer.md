@@ -9,4 +9,11 @@ Thus, the merchant could access the same functions he already have with card sys
 * differ the fund transfer itself until the delivery is under process
 * decrease the amount
 
-Flows for a pull credit transfer
+# Flows for a pull credit transfer
+
+<div>
+          <a href=
+             "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct010.pml">
+            <img alt="Push credit transfer flow, SEPA example" width="100%" src=
+		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct010.pml"/></a>
+	</div>
