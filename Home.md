@@ -1,4 +1,4 @@
-==  the credit transfer paradigm ==
+# The credit transfer paradigm
 
 # Introduction
 This wiki is an introduction on the key elements that structured a web payment using Credit Transfer to move funds. 
