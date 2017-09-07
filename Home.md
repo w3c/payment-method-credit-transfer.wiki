@@ -103,7 +103,7 @@ The main weaknesses are:
 2. Alice needs be sure that she has the proper identifiers for Bob's account and bank. If not, it could be a man in the middle attack and the credit transfer could be sent to the wrong account. As the credit transfer is irrevocable, the protection against this type of attack is important (that is, having a way to securely link the account number and Bob's name)
 3. Alice and Bob need to share the same credit transfer scheme
 
-# Schemes of Credit Transfer
+# Credit Transfer Schemes
 In the payment industry, a scheme is a set of rules that contractually binds the actors (banks) that adhere to this scheme. 
 
 ## SEPA Credit Transfer
