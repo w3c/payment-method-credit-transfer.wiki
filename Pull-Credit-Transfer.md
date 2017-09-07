@@ -1,15 +1,19 @@
 # Definition
-A "Pull credit Transfer" is when the authentication is done by the payer (mandatory) and the trigger is done by the payee.
+A "Pull credit Transfer" is a credit transfer where:
 
-# Why a pull credit transfer
+* the credit transfer is initiated by the payee
+* authentication is performed by the payer (mandatory)
 
-The basic Credit Transfer was designed to transfer funds form account to account. When credit transfer need to be link smoothly with a purchase, it is more operationnal for the merchant to trigger the payment, even if it is a few seconds after the authentication (and acceptation) of the payer.
+# Benefits
 
-Thus, the merchant could access the same functions he already have with card systems:
-* differ the fund transfer itself until the delivery is under process
-* decrease the amount
+Recall that Credit Transfers were designed to transfer funds from account to account. When done in the context of a purchase, it makes more sense operationally for the payee (e.g., the merchant) to initiate the credit transfer, thus the pull credit transfer. Typically this is followed by authentication and acceptance of the credit transfer by the payer.
 
-# Flows for a pull credit transfer
+The pull credit transfer enables merchants to simulate some of the characteristics of a (pull payment) card system:
+
+* delay fund transfer until delivery is in progress.
+* decrease the amount (??What does this mean??)
+
+# Pull credit transfer flow
 
 <div>
           <a href=
@@ -20,7 +24,8 @@ Thus, the merchant could access the same functions he already have with card sys
 
 # Issues with the pull credit transfer
 
-Even if those flows bring some improvments, there are still a lot of issues:
-1. flows (6) and (7) should be normalised in some ways. If not, it will be impossible for any merchant to connect to any bank because they have no prior technical or contratual relationship.
-1. Even if the merchant could wait to trigger the fund transfer, he should not wait too much. Indeed, even if there is the consent of the payer, the funds are not reserved in an escrow system. Thus, if another operation of the payer use the balance of the account, the credit transfer will not be submitted.
-1. It is quite impossible for the bank of the payer to be sure that the merchant is a registered one and not a fake.
+Even if those flows bring some improvements, several issues remain:
+
+1. flows (6) and (7) should be normalised in some ways. If not, it will be impossible for any merchant to connect to an arbitrary bank because they have no prior technical or contractual relationship.
+2. Even if the merchant could wait to trigger the fund transfer, she should not wait too much. Indeed, even if there is the consent of the payer, the funds are not reserved in an escrow system. Thus, if the payer makes another payment, she might deplete the balance of the account, and the credit transfer will not be submitted.
+3. It is quite impossible for the bank of the payer to assure the authenticity of the merchant.
