@@ -9,9 +9,10 @@ In practice, banks often combine these steps so that authentication triggers the
 
 # Definitions
 
-We named "push Credit Transfer" a credit transfer where the authentication and the trigger are done by the payer.
+A "Push credit Transfer" is a credit transfer where:
 
-a "Pull credit Transfer" is when the authentication is done by the payer (mandatory) and the trigger is done by the payee.
+* the credit transfer is initiated by the payer
+* authentication is performed by the payer (mandatory)
 
 # Bill presentment issues in the context of the webpayment
 
