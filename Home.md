@@ -1,27 +1,31 @@
-# The credit transfer paradigm
+# The Credit Transfer Paradigm
 
 # Introduction
-This wiki is an introduction on the key elements that structured a web payment using Credit Transfer to move funds. 
-This document will successively present:
+This wiki introduces key elements of using Credit Transfer to move funds. 
+
 * The credit transfer
 * The bill presentment
 * the [Webpayment credit transfer (Push credit transfer)](https://github.com/w3c/webpayments-methods-credit-transfer-direct-debit/wiki/Push-credit-transfer)
 * the [Webpayment pull credit transfer](https://github.com/w3c/webpayments-methods-credit-transfer-direct-debit/wiki/Pull-Credit-Transfer)
 * the [Credit transfer with Payment Service Provider](https://github.com/w3c/webpayments-methods-credit-transfer-direct-debit/wiki/The-Payment-Initiation-Service-Provider)
 
-All the document will use the terminology and the glossary of the ISO 20022 when possible and personal terms when applicable. Reference to ISO 20022 messages are done only to provide an idea of the dataset necessary for implementation but the aim of the document is provide a logical view of the system.
-This presentation is mainly based on experiences of the SEPA Credit Transfer (SCT based on ISO 20022) and the SEPAmail-RUBIS project that extend the SCT.
+## Terminology
+
+We use terms from 20022 when possible, or personal terms when applicable. Inline references to ISO 20022 messages have been included to provide an idea of the dataset necessary for implementation, but the aim of the document is provide a logical view of the system.
+
+This presentation is mainly based on experience with the SEPA Credit Transfer (SCT based on ISO 20022) and the SEPAmail-RUBIS project that extended the SCT.
 
 # Nominal flows of the Credit Transfer
 
-The main objectif of a credit transfer is to move funds from the account of the originator (the payer) the the beneficiary (the payee). To do that the following steps are done:
-1 the originator initiates the credit transfer to his (her) bank
-2 the bank of the originator debits the account of the originator and then sends the credit transfer to the bank of the beneficiary
-3 the bank of the beneficiary credit the account of the beneficiary and notifies the beneficiary for the reception of money
+The primary goal of a credit transfer is to move funds from the account of the originator (the payer) to that of the beneficiary (the payee), following these steps:
 
-During the second processus, they are additionnal functions in order to settle the accounts of the two banks, accounts that are hold at the central bank. Those details are not worth to be detailed for our purpose. Thos functions are operated by Clearing and Settlement Mechanism (CSM).
+1. The originator initiates the credit transfer at his (her) bank.
+2. The bank of the originator debits the account of the originator and then sends the credit transfer to the bank of the beneficiary.
+3. The bank of the beneficiary credits the account of the beneficiary and notifies the beneficiary that funds have been received.
 
-## The initiation of the credit transfer by the originator
+Note: Step 2 involves additional "behind the scenes" activity by a Clearing and Settlement Mechanism (CSM) to settle the accounts of the two banks, accounts that are held at the central bank.
+
+## Initiation of the credit transfer by the originator
 
 <div>
           <a href=
@@ -30,18 +34,21 @@ During the second processus, they are additionnal functions in order to settle t
 		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct001.pml"/></a>
 	</div>
 
-1.	By the “customer  credit transfer initiation (pain.001)” the customer (Alice) is giving order to her bank to process a credit transfer to the account of Bob
-a.	Alice SHOULD give the identifier of BOB account, mainly based on the IBAN (identifier of the account) and the BIC (identifier of the Bank of Bob)
-2.	The bank of Alice is supposed to answer with a customer Payment status report (aka PSR or pain.002). They could be a series of PSR depending of the Status of treatment at the level of the bank :
-*Status 0 : the bank A receive the file (if done by file, obviously)
-*Satus 1 : the Bank A is able to read the records in the file
-*Satus 2 : The bank A is able to process the record : the account (of Alice) has enough money
-*Status 3 : the credit transfer has been sent and pay trough the CSM (clearing and settlement mechanism)
+1.	By the “customer credit transfer initiation (pain.001)” the customer (Alice) requests that her bank initiate a credit transfer to the account of Bob
+a.	Alice SHOULD give identifiers for Bob's account. These are typically an IBAN (identifier of the account) and BIC (identifier of the Bank)
+2.	The bank of Alice is supposed to answer with one or more customer Payment status reports (aka PSR or pain.002).
+
+PSR status codes are:
+
+0. : Bank A has received the file (if done by file, obviously)
+1. : Bank A is able to read the records in the file
+2. : Bank A is able to process the record : the account (of Alice) has enough money
+3. : The credit transfer has been sent and pay through the CSM (clearing and settlement mechanism)
 
 
 ## Interbank credit transfer
 
-The next phase is then described in the draw below, generally using CSM that are often specialized depending of the types of transaction to manage:
+The next phase is described in the diagram below, generally using CSM that are often specialized depending on the types of transaction to manage:
 * Mass payment, mainly D+1 settlement
 ** Could be, net settlement before clearing
 ** Or, clearing before net  settlement with additional mechanism for risk management
@@ -58,9 +65,9 @@ The next phase is then described in the draw below, generally using CSM that are
 
 The FIToFICustormerCreditTransfer is the pacs.008 of the ISO 20022.
 
-## Notification of Bob
+## Notification to Bob
 
-The next stage is the information of Bob of receiving the funds.
+During the next stage, Bob is notified that funds have been received.
 
 <div>
           <a href=
@@ -69,9 +76,10 @@ The next stage is the information of Bob of receiving the funds.
 		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct004.pml"/></a>
 	</div>
 
-The “BankToCustomerDebitCreditNotification” (or camt054) is the message used to inform Bob of the credit on his account. Other type of information could be used to inform Bob: the statement (camt.053 in the ISO 20022) or any message given by the bank.
+The “BankToCustomerDebitCreditNotification” (or camt054) is the message used to inform Bob of the credit to his account. Bot might also be notified through other means: the statement (camt.053 in the ISO 20022) or any message given by the bank.
 
-This logical description of the flows could have various implementations depending on the interfaces used by Alice and Bob. Those interfaces could be divided into two categories:
+This logical description of the flows could have various implementations depending on the interfaces used by Alice and Bob. Those interfaces could be divided into several categories:
+
 * Home banking
 * File transfer
 * short message
