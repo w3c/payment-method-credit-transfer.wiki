@@ -1,11 +1,11 @@
 # Introduction to the Push Credit Transfer
 
-As we have already seen, the initiation of the credit transfer had 2 main functions:
+As we have already seen, the initiation of the credit transfer involved:
 
-* the authentication of the payer, that is the authentication of the owner of the account (this point is mandatory or by the bank or by the regualtion)
+* the authentication of the payer, that is the authentication of the owner of the account (required by the bank or regulation)
 * the trigger of the credit transfer.
 
-Actually, those two functions are often mixed and the authentication also triggered the credit transfer.
+In practice, banks often combine these steps so that authentication triggers the credit transfer.
 
 # Definitions
 
