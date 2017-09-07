@@ -28,4 +28,4 @@ Even if those flows bring some improvements, several issues remain:
 
 1. flows (6) and (7) should be normalised in some ways. If not, it will be impossible for any merchant to connect to an arbitrary bank because they have no prior technical or contractual relationship.
 2. Even if the merchant could wait to trigger the fund transfer, she should not wait too much. Indeed, even if there is the consent of the payer, the funds are not reserved in an escrow system. Thus, if the payer makes another payment, she might deplete the balance of the account, and the credit transfer will not be submitted.
-3. It is quite impossible for the bank of the payer to assure the authenticity of the merchant.
+3. It is quite impossible for the bank of the payer to authenticate the merchant.
