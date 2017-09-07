@@ -86,9 +86,9 @@ This logical description of the flows could have various implementations dependi
 
 # Limitations of the credit transfer
 ## Operational issues
-Two major issues on the Credit transfer service:
+There are two major issues with credit transfer services:
 1.	Bob is obliged to give, by another means, the amount requested and his account identifiers, such as IBAN and BIC
-2.	Bob is not informed of the status of the credit transfer (Alice is by the flow 2) and so is obliged to wait at the flow 4 to be sure that the funds are available. This could be a minor drawback if the clearing and settlement mechanism is very quick (few seconds) with is not the case for most of the existing systems.
+2.	Although Alice knows the status of the credit transfer by step 2 of the flow, Bob must wait until step 4 to be sure that the funds are available. This could be a minor drawback if the clearing and settlement mechanism is very quick (few seconds). However, most existing systems are not that fast.
 
 <div>
           <a href=
@@ -99,33 +99,36 @@ Two major issues on the Credit transfer service:
 
 ## Weakness of the credit transfer
 The main weaknesses are:
-1. On flow 1, the necessity of a secure validation of the CreditTransferInitiation to avoid fraud. Those authentication mechanism depend on the type of clients (customer, companies) and are up to the bank
-2. Alice should be sure that the account number of Bob (IBAN/BIC) are thos of Bob. If not, it could be a man in the middle attack and the credit transfer goes to another account. As the credit transfer is irrevocable, the protection against this type of attack is important (that is, having a way to securely link the account number and Bob's name)
-3. Alice and Bob should share the same credit transfer scheme
+1. In step 1 of the flow, it is important to validate the CreditTransferInitiation to avoid fraud. Those authentication mechanism depends on the type of clients (customer, companies) and is at the discretion of the bank.
+2. Alice needs be sure that she has the proper identifiers for Bob's account and bank. If not, it could be a man in the middle attack and the credit transfer could be sent to the wrong account. As the credit transfer is irrevocable, the protection against this type of attack is important (that is, having a way to securely link the account number and Bob's name)
+3. Alice and Bob need to share the same credit transfer scheme
 
 # Schemes of Credit Transfer
-In the payment industry, a scheme is a set of rule, that contractually binds the actors (banks) that adhere to this scheme. 
+In the payment industry, a scheme is a set of rules that contractually binds the actors (banks) that adhere to this scheme. 
 
 ## SEPA Credit Transfer
-For example, the SEPA Credit Transfer (SCT) scheme, is defined by the EPC
-[European Payment Council](https://www.europeanpaymentscouncil.eu/) and states the format to be used, the speed of the credit transfer. All those rules are due to have a harmonized usage through Europe and also to comply with legislation. Maximum time from debit of the account of Alice and Credit account of Bob is one day
+For example, the SEPA Credit Transfer (SCT) scheme is defined by the EPC
+[European Payment Council](https://www.europeanpaymentscouncil.eu/). It describes the format to be used and the speed of the credit transfer. All those rules are due to have a harmonized usage through Europe and also to comply with legislation. Maximum time from debit of the account of Alice and Credit account of Bob is one day.
 
 ## Instant Payment
 A new scheme is under construction in Europe in order to have a  maximum time between debit and credit of 10 seconds.
 
-## Corespondent Banking
-The corespondent banking is a generic term for a hudge number of bilateral agreements between banks in order ot provide Credit Transfer from almost any banks in the world to any banks. So far, it is not exactly a scheme because rules are not always the same: they depend of each bilateral agreement.
-As it is quite impossible for a bank to manage bilateral agreements with ALL the banks of the planet, a credit transfer could spring from different banks before reaching the ultimate target. This lead to a feeling of no transparency of the system.
+## Correspondent Banking
+Correspondent banking is a generic term for a huge number of bilateral agreements between banks in order to enable Credit Transfers between (almost) any banks. So far, it is not exactly a scheme because the rules change from one bilateral agreement to the next.
+
+As it is quite impossible for a bank to manage bilateral agreements with ALL the banks on the planet, a credit transfer could spring from different banks before reaching the ultimate target. This leads to a feeling of lack of transparency in the system.
+
 Technically those bilateral agreement use the SWIFT network but it could also be other networks or direct connections.
 
 ## Faster Payment
-Instant Payment used in UK.
+Instant Payment is used in UK.
 
 # Credit Transfer versus Payment
 
-In our view a payment is a mechanism that links a purchase (done by Alice from Bob the retailer) with the transfer of funds between the account of Alice and the account of Bob.
+In our view a **payment** is a mechanism that links a purchase (by Alice from Bob the retailer) with the transfer of funds (between the account of Alice and the account of Bob).
 
-The Credit Transfer could be used to pay purchases but also to manage accounts (cash management). As the credit transfer is not specifically designed to make payment (unlike a card system wich is design specifically to do payement), other additional mechanism help to do that.
+Unlike card payments, which are specifically designed for payments, credit transfers are not just for payments.
+They can also be used for "cash management," that is account management.
 
 # The bill presentment
 ## Flows of the Bill presentment mechanism with Credit Transfer
