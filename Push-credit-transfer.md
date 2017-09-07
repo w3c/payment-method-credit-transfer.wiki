@@ -34,8 +34,9 @@ In order to cope with the issues previously highlighted, we propose a flow diagr
 		 "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct009.pml"/></a>
 	</div>
 
-Even if those flows give improvments, there are still issues:
-1. account of the payee should not be tampered during the flow (1), if not the money will reach another account
-2. the merchant should be abble to control the validity of the information of the bank (that is the data of the payment status report) in order to be sure that the credit transfer is correctly initiated
+Even if those flows give improvements, several issues remain:
 
-Furthermore, it si impossible for the merchant to finally change the amount (for example, if part of items are not available at same time) or to differ the payment. delay the payment is required wiith some legislation in order to synchronise the payment with the delivery.
+1. account of the payee must not be tampered during the flow (1), if not the money will reach another account
+2. the merchant should be able to control the validity of the information of the bank (that is the data of the payment status report) in order to ensure that the credit transfer is correctly initiated
+
+Furthermore, it is impossible for the merchant to finally change the amount (for example, if part of items are not available at same time) or to delay the payment. Some legislation requires payment delays in order to synchronize  payment and delivery.
