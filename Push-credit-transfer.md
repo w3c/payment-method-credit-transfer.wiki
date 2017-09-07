@@ -14,9 +14,8 @@ A "Push credit Transfer" is a credit transfer where:
 * the credit transfer is initiated by the payer
 * authentication is performed by the payer (mandatory)
 
-# Bill presentment issues in the context of the webpayment
+# Reminder of bill presentment issues (for comparison)
 
-(??Why is this diagram here??)
 
 <div>
           <a href=
