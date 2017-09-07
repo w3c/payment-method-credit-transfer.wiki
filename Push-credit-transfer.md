@@ -16,6 +16,8 @@ A "Push credit Transfer" is a credit transfer where:
 
 # Bill presentment issues in the context of the webpayment
 
+(??Why is this diagram here??)
+
 <div>
           <a href=
              "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/webpayments-methods-credit-transfer-direct-debit/gh-pages/sct008.pml">
