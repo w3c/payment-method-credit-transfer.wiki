@@ -25,7 +25,7 @@ Main principles written in the directive:
 	</div>
 
 # Main advantage of those flows
-These flows enable a very simple interface for the payer. In the model of the Web Payments Working Group,
+These flows enable a very simple interface for the payer. Using the model of the Web Payments Working Group:
 a payment app is reduced to a form filler with an account number. With the account number (IBAN in Europe), the PISP could:
 1. infer the bank of the payer
 2. infer the URL of the API of the Bank
